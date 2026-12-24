@@ -2,7 +2,7 @@
 title: "Getting Started with FastAPI: A Beginner-Friendly Guide with Code Examples"
 slug: "getting-started-with-fastapi-guide"
 topic: "fastapi"
-updated_at: "2026-12-24T12:55:03.618Z"
+updated_at: "2026-12-24T12:55:43.095Z"
 ---
 ![Getting Started with FastAPI](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/fastapi/assets/389289ec-c483-41e1-82de-d33307c044bc-my1kc1q3.webp)
 ### 1. Install FastAPI
@@ -104,10 +104,3 @@ When you're ready to deploy for production, swap `dev` for `run`:
 fastapi run main.py
 
 ```
-
-Would you like an example of connecting this to a database (like SQLite) or setting up CORS so a frontend app can talk to it?
-![389289ec c483 41e1 82de d33307c044bc my1kc1q3](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/fastapi/assets/389289ec-c483-41e1-82de-d33307c044bc-my1kc1q3.webp)
-
-![389289ec c483 41e1 82de d33307c044bc my1kc1q3](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/fastapi/assets/389289ec-c483-41e1-82de-d33307c044bc-my1kc1q3.webp)
-
-![389289ec c483 41e1 82de d33307c044bc my1kc1q3](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/fastapi/assets/389289ec-c483-41e1-82de-d33307c044bc-my1kc1q3.webp)
