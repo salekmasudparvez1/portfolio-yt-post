@@ -9,13 +9,7 @@
     "title": "Core Routing",
     "slug": "core-routing",
     "is_folder": true,
-    "children": [
-      {
-        "title": "Request Body",
-        "slug": "request-body",
-        "is_folder": false
-      }
-    ]
+    "children": []
   },
   {
     "title": "Production Patterns",
