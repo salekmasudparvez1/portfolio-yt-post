@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Core SQL",
+    "slug": "core-sql",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "Schema Design",
+        "slug": "schema-design",
+        "is_folder": false
+      },
+      {
+        "title": "Indexing & EXPLAIN",
+        "slug": "indexing-explain",
+        "is_folder": false
+      }
+    ]
+  },
+  {
+    "title": "AI & Reliability",
+    "slug": "ai-reliability",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "pgvector Search",
+        "slug": "pgvector-search",
+        "is_folder": false
+      },
+      {
+        "title": "Transactions & Locking",
+        "slug": "transactions-locking",
+        "is_folder": false
+      }
+    ]
+  }
+]
