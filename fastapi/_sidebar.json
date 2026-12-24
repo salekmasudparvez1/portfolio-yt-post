@@ -3,13 +3,7 @@
     "title": "Getting Started",
     "slug": "getting-started",
     "is_folder": true,
-    "children": [
-      {
-        "title": "First Steps",
-        "slug": "first-steps",
-        "is_folder": false
-      }
-    ]
+    "children": []
   },
   {
     "title": "Core Routing",
