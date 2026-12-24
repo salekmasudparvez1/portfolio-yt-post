@@ -1,0 +1,36 @@
+[
+  {
+    "title": "App Router",
+    "slug": "app-router",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "Server Components",
+        "slug": "server-components",
+        "is_folder": false
+      },
+      {
+        "title": "Route Handlers",
+        "slug": "route-handlers",
+        "is_folder": false
+      }
+    ]
+  },
+  {
+    "title": "Performance & SEO",
+    "slug": "performance-seo",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "Caching & Revalidation",
+        "slug": "caching-revalidation",
+        "is_folder": false
+      },
+      {
+        "title": "SEO & Metadata",
+        "slug": "seo-metadata",
+        "is_folder": false
+      }
+    ]
+  }
+]
