@@ -17,11 +17,6 @@
     "is_folder": true,
     "children": [
       {
-        "title": "Dependency Injection",
-        "slug": "dependency-injection",
-        "is_folder": false
-      },
-      {
         "title": "Async ML Serving",
         "slug": "async-ml-serving",
         "is_folder": false
