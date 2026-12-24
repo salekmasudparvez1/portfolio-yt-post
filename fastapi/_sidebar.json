@@ -15,12 +15,6 @@
     "title": "Production Patterns",
     "slug": "production-patterns",
     "is_folder": true,
-    "children": [
-      {
-        "title": "Async ML Serving",
-        "slug": "async-ml-serving",
-        "is_folder": false
-      }
-    ]
+    "children": []
   }
 ]
