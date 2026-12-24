@@ -2,7 +2,7 @@
 title: "FastAPI Introduction"
 slug: "introduction"
 topic: "fastapi"
-updated_at: "2026-12-24T13:02:26.532Z"
+updated_at: "2026-12-24T13:02:32.229Z"
 suggested_topics:
   - { title: "Installation", slug: "installation", topic_slug: "fastapi" }
   - { title: "Async & Await", slug: "async-await", topic_slug: "python" }
