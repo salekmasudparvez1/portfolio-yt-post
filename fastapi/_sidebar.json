@@ -11,11 +11,6 @@
     "is_folder": true,
     "children": [
       {
-        "title": "Path Parameters",
-        "slug": "path-parameters",
-        "is_folder": false
-      },
-      {
         "title": "Query Parameters",
         "slug": "query-parameters",
         "is_folder": false
