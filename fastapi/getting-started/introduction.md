@@ -2,12 +2,13 @@
 title: "FastAPI Introduction"
 slug: "introduction"
 topic: "fastapi"
-updated_at: "2026-12-24T11:30:00Z"
+updated_at: "2026-12-24T13:02:26.532Z"
 suggested_topics:
   - { title: "Installation", slug: "installation", topic_slug: "fastapi" }
   - { title: "Async & Await", slug: "async-await", topic_slug: "python" }
   - { title: "Model Serving", slug: "model-serving", topic_slug: "mlops" }
 ---
+![Getting Started with FastAPI](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/fastapi/assets/389289ec-c483-41e1-82de-d33307c044bc-my1kc1q3.webp)
 FastAPI is a modern, fast (high-performance) web framework for building REST and inference APIs with **Python 3.10+** based on standard Python type hints.
 
 :::cards
