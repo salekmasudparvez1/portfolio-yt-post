@@ -3,7 +3,13 @@
     "title": "Getting Started",
     "slug": "getting-started",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "Getting Started with FastAPI: A Beginner-Friendly Guide with Code Examples",
+        "slug": "getting-started-with-fastapi-guide",
+        "is_folder": false
+      }
+    ]
   },
   {
     "title": "Core Routing",
