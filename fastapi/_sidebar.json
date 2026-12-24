@@ -5,8 +5,18 @@
     "is_folder": true,
     "children": [
       {
-        "title": "Getting Started with FastAPI: A Beginner-Friendly Guide with Code Examples",
-        "slug": "getting-started-with-fastapi-guide",
+        "title": "Introduction",
+        "slug": "introduction",
+        "is_folder": false
+      },
+      {
+        "title": "Installation",
+        "slug": "installation",
+        "is_folder": false
+      },
+      {
+        "title": "First Steps",
+        "slug": "first-steps",
         "is_folder": false
       }
     ]
@@ -15,12 +25,39 @@
     "title": "Core Routing",
     "slug": "core-routing",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "Path Parameters",
+        "slug": "path-parameters",
+        "is_folder": false
+      },
+      {
+        "title": "Query Parameters",
+        "slug": "query-parameters",
+        "is_folder": false
+      },
+      {
+        "title": "Request Body",
+        "slug": "request-body",
+        "is_folder": false
+      }
+    ]
   },
   {
     "title": "Production Patterns",
     "slug": "production-patterns",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "Dependency Injection",
+        "slug": "dependency-injection",
+        "is_folder": false
+      },
+      {
+        "title": "Async ML Serving",
+        "slug": "async-ml-serving",
+        "is_folder": false
+      }
+    ]
   }
 ]
