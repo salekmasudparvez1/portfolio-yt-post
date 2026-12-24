@@ -1,0 +1,36 @@
+[
+  {
+    "title": "Foundations",
+    "slug": "foundations",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "Python Overview",
+        "slug": "overview",
+        "is_folder": false
+      },
+      {
+        "title": "Type Hints",
+        "slug": "type-hints",
+        "is_folder": false
+      }
+    ]
+  },
+  {
+    "title": "Concurrency & Models",
+    "slug": "concurrency-models",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "Async & Await",
+        "slug": "async-await",
+        "is_folder": false
+      },
+      {
+        "title": "Dataclasses & Pydantic",
+        "slug": "dataclasses-pydantic",
+        "is_folder": false
+      }
+    ]
+  }
+]
