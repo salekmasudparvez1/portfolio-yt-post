@@ -2,13 +2,8 @@
 title: "Core Building Blocks"
 slug: "core-building-blocks"
 topic: "redux-toolkit"
-updated_at: "2026-12-25T13:28:32.006Z"
+updated_at: "2026-12-25T13:29:07.807Z"
 ---
----
-title: Redux Glossary
-description: A quick-reference guide to core Redux Toolkit concepts, illustrated with a SaaS E-Commerce App.
----
-
 # Redux Glossary
 
 A complete reference to Redux concepts explained through a **SaaS E-Commerce App**. Once these terms click, every line of Redux code will make sense.
