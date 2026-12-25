@@ -1,13 +1,14 @@
 [
   {
-    "title": "Introduction",
-    "slug": "introduction",
-    "is_folder": false
-  },
-  {
     "title": "Getting Started",
     "slug": "getting-started",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "Introduction",
+        "slug": "introduction",
+        "is_folder": false
+      }
+    ]
   }
 ]
