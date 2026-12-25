@@ -10,5 +10,10 @@
         "is_folder": false
       }
     ]
+  },
+  {
+    "title": "Core Building Blocks",
+    "slug": "core-building-blocks",
+    "is_folder": false
   }
 ]
