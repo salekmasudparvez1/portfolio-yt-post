@@ -1,0 +1,62 @@
+{
+  "repo": "salekmasudparvez1/portfolio-yt-post",
+  "updated_at": "2026-12-25T10:45:54.896Z",
+  "topics": [
+    {
+      "slug": "fastapi",
+      "title": "FastAPI",
+      "tagline": "High-performance async Python APIs, Pydantic validation, and OpenAPI docs.",
+      "github_path": "fastapi",
+      "sort_order": 0
+    },
+    {
+      "slug": "python",
+      "title": "Python",
+      "tagline": "Typed Python patterns, async concurrency, and Pydantic data modeling.",
+      "github_path": "python",
+      "sort_order": 1
+    },
+    {
+      "slug": "postgresql",
+      "title": "PostgreSQL",
+      "tagline": "Relational schema modeling, indexing, transactions, and pgvector AI search.",
+      "github_path": "postgresql",
+      "sort_order": 2
+    },
+    {
+      "slug": "nextjs",
+      "title": "Next.js",
+      "tagline": "App Router Server Components, streaming APIs, caching, and technical SEO.",
+      "github_path": "nextjs",
+      "sort_order": 3
+    },
+    {
+      "slug": "docker",
+      "title": "Docker",
+      "tagline": "Multi-stage container builds, Compose stacks, and production security.",
+      "github_path": "docker",
+      "sort_order": 4
+    },
+    {
+      "slug": "pytorch",
+      "title": "PyTorch",
+      "tagline": "Tensors, autograd training loops, CNN/YOLO vision models, and ONNX export.",
+      "github_path": "pytorch",
+      "sort_order": 5
+    },
+    {
+      "slug": "mlops",
+      "title": "MLOps",
+      "tagline": "Reproducible experiment tracking, containerized model serving, and drift alerts.",
+      "github_path": "mlops",
+      "sort_order": 6
+    },
+    {
+      "slug": "redux-toolkit",
+      "title": "Redux-Toolkit",
+      "tagline": "We specifically created Redux Toolkit to eliminate the \"boilerplate\" from hand-written Redux logic, prevent common mistakes, and provide APIs that simplify standard Redux tasks.",
+      "github_path": "redux-toolkit",
+      "sort_order": 7
+    }
+  ]
+}
