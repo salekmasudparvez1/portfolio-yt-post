@@ -15,5 +15,11 @@
         "is_folder": false
       }
     ]
+  },
+  {
+    "title": "auth",
+    "slug": "auth",
+    "is_folder": true,
+    "children": []
   }
 ]
