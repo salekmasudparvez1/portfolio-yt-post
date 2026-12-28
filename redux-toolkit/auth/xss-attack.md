@@ -2,7 +2,7 @@
 title: "Stop XSS Token Theft in Next.js + Redux Toolkit (Memory Access Token + HttpOnly Cookie Guide)"
 slug: "xss-attack"
 topic: "redux-toolkit"
-updated_at: "2026-12-28T15:04:18.997Z"
+updated_at: "2026-12-28T15:04:27.046Z"
 ---
 ![images my7eqyhz](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/redux-toolkit/assets/images-my7eqyhz.jpg)
 
