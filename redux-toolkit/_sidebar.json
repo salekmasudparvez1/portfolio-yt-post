@@ -20,6 +20,12 @@
     "title": "auth",
     "slug": "auth",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "Stop XSS Token Theft in Next.js + Redux Toolkit (Memory Access Token + HttpOnly Cookie Guide)",
+        "slug": "xss-attack",
+        "is_folder": false
+      }
+    ]
   }
 ]
