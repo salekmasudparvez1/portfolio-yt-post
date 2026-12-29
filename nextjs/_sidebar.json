@@ -37,6 +37,10 @@
     "title": "Middleware",
     "slug": "middleware",
     "is_folder": true,
-    "children": []
+    "children": [{
+        "title": "Middleware",
+        "slug": "middleware",
+        "is_folder": false
+      },]
   }
 ]
