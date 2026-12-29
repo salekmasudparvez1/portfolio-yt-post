@@ -2,7 +2,7 @@
 title: "Under the Hood: Next.js Auth Middleware (proxy.ts)"
 slug: "middleware"
 topic: "nextjs"
-updated_at: "2026-12-29T16:51:08.774Z"
+updated_at: "2026-12-29T16:51:14.151Z"
 ---
 ![image my8y09uv](https://raw.githubusercontent.com/salekmasudparvez1/portfolio-yt-post/main/nextjs/assets/image-my8y09uv.png)
 
