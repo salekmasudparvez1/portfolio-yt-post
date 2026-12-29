@@ -32,5 +32,23 @@
         "is_folder": false
       }
     ]
+  },
+  {
+    "title": "Middleware",
+    "slug": "middleware",
+    "is_folder": true,
+    "children": [
+      {
+        "title": "middleware",
+        "slug": "middleware",
+        "is_folder": false
+      }
+    ]
+  },
+  {
+    "title": "Folder-architect",
+    "slug": "folder-architect",
+    "is_folder": true,
+    "children": []
   }
 ]
