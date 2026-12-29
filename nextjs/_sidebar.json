@@ -49,6 +49,12 @@
     "title": "Folder-architect",
     "slug": "folder-architect",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "SaaS Folder Architecture | Example",
+        "slug": "folder-architect",
+        "is_folder": false
+      }
+    ]
   }
 ]
