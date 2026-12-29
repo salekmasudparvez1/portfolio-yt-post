@@ -32,5 +32,10 @@
         "is_folder": false
       }
     ]
+  },
+  {
+    "title": "Under the Hood: Next.js Auth Middleware (proxy.ts)",
+    "slug": "middleware",
+    "is_folder": false
   }
 ]
