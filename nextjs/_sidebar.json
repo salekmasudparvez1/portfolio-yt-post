@@ -32,11 +32,5 @@
         "is_folder": false
       }
     ]
-  },
-  {
-    "title": "middleware",
-    "slug": "middleware",
-    "is_folder": true,
-    "children": []
   }
 ]
