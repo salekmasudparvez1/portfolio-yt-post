@@ -2,7 +2,7 @@
 title: "Environment-Management"
 slug: "env-lru"
 topic: "fastapi"
-updated_at: "2026-12-31T17:05:44.748Z"
+updated_at: "2026-12-31T17:07:35.056Z"
 ---
 Here is your updated, cleaned-up note—keeping your exact structure and style while integrating the **`DB_HOST` / `URL.create` / `DATABASE_URL` `@property`** pattern, **Alembic setup**, and **`asyncpg`** explanation cleanly throughout.
 
