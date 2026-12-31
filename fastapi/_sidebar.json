@@ -59,5 +59,11 @@
         "is_folder": false
       }
     ]
+  },
+  {
+    "title": "Settings & Environment",
+    "slug": "settings-environment",
+    "is_folder": true,
+    "children": []
   }
 ]
