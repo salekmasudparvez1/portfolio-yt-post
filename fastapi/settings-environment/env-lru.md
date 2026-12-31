@@ -2,12 +2,8 @@
 title: "Environment-Management"
 slug: "env-lru"
 topic: "fastapi"
-updated_at: "2026-12-31T17:07:35.056Z"
+updated_at: "2026-12-31T17:07:58.615Z"
 ---
-Here is your updated, cleaned-up note—keeping your exact structure and style while integrating the **`DB_HOST` / `URL.create` / `DATABASE_URL` `@property`** pattern, **Alembic setup**, and **`asyncpg`** explanation cleanly throughout.
-
----
-
 # Production-Level Secure `.env` Management with `@lru_cache` (FastAPI)
 
 For FastAPI or Python projects, there is a very common use case of handling environment variables. In this part, we will talk about how to manage `.env` in a project securely and efficiently, especially for Python.
