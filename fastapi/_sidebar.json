@@ -64,6 +64,12 @@
     "title": "Settings & Environment",
     "slug": "settings-environment",
     "is_folder": true,
-    "children": []
+    "children": [
+      {
+        "title": "instruction",
+        "slug": "env-instruction",
+        "is_folder": false
+      }
+    ]
   }
 ]
