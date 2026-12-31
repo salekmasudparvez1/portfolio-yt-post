@@ -69,6 +69,11 @@
         "title": "instruction",
         "slug": "env-instruction",
         "is_folder": false
+      },
+      {
+        "title": "Least Recently Used (LRU) Cache",
+        "slug": "least-recently-used-lru-cache",
+        "is_folder": false
       }
     ]
   }
